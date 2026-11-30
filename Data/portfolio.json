@@ -1,0 +1,327 @@
+{
+  "meta": {
+    "siteTitle": "Vaishnavi I — Aspiring Semiconductor Engineer",
+    "description": "Portfolio of Vaishnavi I, final-year EEE student at K. Ramakrishnan College of Technology. Embedded systems, LoRa and EV electrical systems; engineering intern at BHEL.",
+    "repo": "",
+    "branch": "main"
+  },
+  "headings": {
+    "journey": "Steady currents, *deeper waters*.",
+    "journeyNote": "The milestones that shaped how I work — scroll and follow the current.",
+    "patents": "Ideas on *record*.",
+    "patentsNote": "",
+    "work": "Projects I've *built*.",
+    "workNote": "Tap any project for the full story, photos and the tools behind it.",
+    "experience": "Inside a *power plant*.",
+    "skills": "The *toolkit*.",
+    "education": "Always *learning*.",
+    "contact": "Let's build something together."
+  },
+  "profile": {
+    "name": "Vaishnavi I",
+    "monogram": "VI",
+    "title": "Aspiring semiconductor engineer",
+    "roles": [
+      "embedded systems",
+      "semiconductor engineering",
+      "defence technology",
+      "EV electrical systems"
+    ],
+    "focus": [
+      "Embedded systems",
+      "Semiconductors",
+      "Defence technology"
+    ],
+    "tagline": "Electronics and embedded systems enthusiast, growing toward semiconductors and defence technology.",
+    "now": "",
+    "aboutLead": "Hands-on with *ESP32, LoRa and EV systems* — and growing toward semiconductors.",
+    "about": "I'm a final-year Electrical and Electronics Engineering student at K. Ramakrishnan College of Technology, Trichy, with a strong interest in embedded systems, defence technology, electrical systems and engineering innovation.\n\nThrough academic projects and my internship at Bharat Heavy Electricals Limited (BHEL), I've worked hands-on with ESP32-based communication systems, LoRa, GPS and electric-vehicle technology. I want to apply that to real-world challenges in defence and advanced technology development.",
+    "location": "Tiruchirappalli, Tamil Nadu, India",
+    "email": "navi47260@gmail.com",
+    "phone": "+91 7708387328",
+    "showPhone": false,
+    "available": true,
+    "availableText": "Open to roles · 2027 batch",
+    "photo": "",
+    "resume": "assets/resume/Vaishnavi_I_Resume.pdf",
+    "linkedin": "https://www.linkedin.com/in/ivaishnavi",
+    "github": ""
+  },
+  "stats": [
+    {
+      "value": 8.62,
+      "auto": "",
+      "decimals": 2,
+      "suffix": "",
+      "label": "B.E. CGPA"
+    },
+    {
+      "value": 3,
+      "auto": "projects",
+      "decimals": 0,
+      "suffix": "",
+      "label": "Technical projects"
+    },
+    {
+      "value": 8,
+      "auto": "certifications",
+      "decimals": 0,
+      "suffix": "",
+      "label": "Certifications"
+    }
+  ],
+  "timeline": [
+    {
+      "year": "2023",
+      "title": "Class 12",
+      "place": "BHEL Matriculation Higher Secondary School, Trichy",
+      "text": "Tamil Nadu State Board."
+    },
+    {
+      "year": "2023",
+      "title": "Joined B.E. Electrical and Electronics Engineering",
+      "place": "K. Ramakrishnan College of Technology, Trichy",
+      "text": "Anna University."
+    },
+    {
+      "year": "Project",
+      "title": "Adaptive headlight control",
+      "place": "Embedded systems · sensors",
+      "text": "Headlights that adjust to fog, oncoming traffic and obstacles."
+    },
+    {
+      "year": "Jun 2026",
+      "title": "Engineering intern, electrical engineering",
+      "place": "Bharat Heavy Electricals Limited (BHEL), Trichy",
+      "text": "Industrial equipment and power-sector operations in a large manufacturing plant."
+    },
+    {
+      "year": "Student team",
+      "title": "Solar Electric Vehicle Championship",
+      "place": "Team Grip Motus Raze",
+      "text": "Vehicle electrical architecture, power management, motor control and CAN."
+    },
+    {
+      "year": "Project",
+      "title": "Ambulance-to-vehicle communication over LoRa",
+      "place": "ESP32 · LoRa · GPS",
+      "text": "Vehicle-to-vehicle relay that works without cellular or internet coverage."
+    },
+    {
+      "year": "2027",
+      "title": "B.E. graduation",
+      "place": "Expected",
+      "text": "Ready for semiconductor, embedded and defence technology roles."
+    }
+  ],
+  "highlights": [
+    {
+      "kind": "Industrial experience",
+      "title": "Engineering Intern, Electrical Engineering — Bharat Heavy Electricals Limited",
+      "detail": "Practical exposure to electrical engineering systems, industrial equipment and power-sector operations, and to the manufacturing, assembly, testing and maintenance of electrical equipment.",
+      "visual": "turbine",
+      "icon": "gear",
+      "numberLabel": "Location",
+      "number": "Trichy",
+      "dateLabel": "Duration",
+      "date": "Jun – Jul 2026"
+    }
+  ],
+  "patents": [],
+  "projects": [
+    {
+      "title": "Ambulance-to-vehicle communication over LoRa",
+      "category": "Embedded systems",
+      "badge": "LoRa · V2V",
+      "role": "Real-time emergency communication",
+      "year": "",
+      "icon": "antenna",
+      "summary": "A vehicle-to-vehicle communication and relay mechanism that extends coverage where there is no cellular or internet connectivity.",
+      "tools": [
+        "ESP32",
+        "LoRa",
+        "GPS"
+      ],
+      "points": [
+        "Designed a vehicle-to-vehicle communication and relay mechanism to improve coverage without cellular or internet connectivity.",
+        "Explored how low-power wireless communication can support emergency response and intelligent transportation systems."
+      ],
+      "images": [],
+      "link": "",
+      "video": ""
+    },
+    {
+      "title": "Adaptive headlight control for road safety",
+      "category": "Embedded systems",
+      "badge": "Road safety",
+      "role": "Embedded system",
+      "year": "",
+      "icon": "bulb",
+      "summary": "An embedded system that adjusts the headlights automatically to the weather and the vehicles around it.",
+      "tools": [
+        "Embedded systems",
+        "Sensors"
+      ],
+      "points": [
+        "Developed an embedded system that adjusts the headlights automatically based on environmental conditions and the vehicle's surroundings.",
+        "Incorporated fog detection, oncoming-headlight detection and obstacle detection concepts.",
+        "Explored sensor-based control to improve visibility and reduce glare at night and in low visibility."
+      ],
+      "images": [],
+      "link": "",
+      "video": ""
+    },
+    {
+      "title": "Solar electric vehicle — SEVC",
+      "category": "EV systems",
+      "badge": "Team Grip Motus Raze",
+      "role": "Vehicle electrical systems",
+      "year": "",
+      "icon": "sun",
+      "summary": "A solar-assisted electric vehicle integrating a PMSM motor, solar charging, battery, motor controller and electrical protection.",
+      "tools": [
+        "PMSM motor",
+        "Solar charging",
+        "Battery",
+        "Motor controller",
+        "CAN"
+      ],
+      "points": [
+        "Designed and developed a solar-assisted electric vehicle with a PMSM motor, solar charging system, battery, motor controller and electrical protection systems.",
+        "Worked on the vehicle's electrical architecture, power management, motor control, CAN communication and electrical safety."
+      ],
+      "images": [],
+      "link": "",
+      "video": ""
+    }
+  ],
+  "experience": [
+    {
+      "role": "Engineering intern, electrical engineering",
+      "company": "Bharat Heavy Electricals Limited (BHEL), Trichy",
+      "period": "Jun – Jul 2026",
+      "points": [
+        "Gained practical exposure to electrical engineering systems, industrial equipment and power-sector operations in a large-scale manufacturing environment.",
+        "Observed the manufacturing, assembly, testing and maintenance of electrical and industrial equipment.",
+        "Built technical knowledge, teamwork and problem-solving skills by working with engineers and industry professionals."
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "Electrical and embedded",
+      "items": [
+        "ESP32",
+        "LoRa",
+        "GPS",
+        "Circuit design",
+        "Embedded systems",
+        "Electric vehicles",
+        "Power management"
+      ]
+    },
+    {
+      "group": "Tools",
+      "items": [
+        "Altium Designer (PCB)",
+        "Siemens SIMATIC (PLC)"
+      ]
+    },
+    {
+      "group": "Also exploring",
+      "items": [
+        "Remote sensing and GIS",
+        "Generative AI",
+        "Cybersecurity (CompTIA Security+)"
+      ]
+    },
+    {
+      "group": "Soft skills",
+      "items": [
+        "Communication",
+        "Leadership",
+        "Teamwork",
+        "Collaboration",
+        "Adaptability",
+        "Time management",
+        "Quick learning"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Engineering",
+      "field": "Electrical and Electronics Engineering",
+      "school": "K. Ramakrishnan College of Technology, Trichy · Anna University",
+      "period": "2023 – 2027",
+      "score": "CGPA 8.62"
+    },
+    {
+      "degree": "Class 12",
+      "field": "",
+      "school": "BHEL Matriculation Higher Secondary School, Trichy · Tamil Nadu State Board",
+      "period": "2023",
+      "score": "65%"
+    }
+  ],
+  "certifications": [
+    {
+      "title": "SIMATIC Basics of PLC Programming",
+      "issuer": "Siemens",
+      "year": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "title": "PCB Design Certification",
+      "issuer": "Altium Designer",
+      "year": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "title": "Wireless, Mobile and Embedded Device Security",
+      "issuer": "Infosys",
+      "year": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "title": "MATLAB Onramp",
+      "issuer": "MathWorks",
+      "year": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "title": "Basics of Mechanical Engineering (Elite)",
+      "issuer": "NPTEL",
+      "year": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "title": "Data Science with Python",
+      "issuer": "Wipro TalentNext",
+      "year": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "title": "Introduction to MongoDB",
+      "issuer": "MongoDB",
+      "year": "",
+      "image": "",
+      "link": ""
+    },
+    {
+      "title": "Overview of Geographical Information System",
+      "issuer": "IIRS",
+      "year": "",
+      "image": "",
+      "link": ""
+    }
+  ],
+  "workshops": [],
+  "languages": []
+}
